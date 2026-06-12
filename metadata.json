@@ -1,0 +1,6 @@
+{
+  "name": "FINAC",
+  "description": "AI-powered alternative credit underwriting system for Nigeria's informal SMEs, converting digital behavior and business patterns into productive asset financing decisions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
